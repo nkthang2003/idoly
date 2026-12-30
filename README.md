@@ -1,56 +1,33 @@
-# Welcome to your Expo app 👋
+# IDOLY
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Workspace gồm đặc tả code-generation và ứng dụng mobile React Native/Expo.
 
-## Get started
+## Thư mục
 
-1. Install dependencies
+- `docs/codegen/`: nguồn chuẩn về requirement, flow, screen, state và decision.
+- `mobile/`: ứng dụng front end dùng mock data/local state.
+- `design_doc/`: tài liệu thiết kế nguồn.
 
-   ```bash
-   npm install
-   ```
-
-2. Start the app
-
-   ```bash
-   npx expo start
-   ```
-
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **src/app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
+## Chạy ứng dụng trên Android thật
 
 ```bash
-npm run reset-project
+cd mobile
+npm install
+npm start
 ```
 
-This command will move the starter code to the **example** directory and create a blank **src/app** directory where you can start developing.
+Mở Expo Go trên điện thoại Android và quét mã QR. Máy tính và điện thoại cần dùng cùng mạng; nếu LAN không hoạt động, chạy:
 
-### Other setup steps
+```bash
+npx expo start --tunnel
+```
 
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
+## Trạng thái hiện tại
 
-## Learn more
+- Hoàn thành Foundation và lát cắt Khám phá → Creator → Community.
+- Có search/filter, follow, join/leave confirmation, Account Switcher và AsyncStorage schema v1.
+- `npm run check`, Expo Doctor và Android Metro export đều đạt.
+- Chưa có backend, database, authentication hoặc payment thật.
+- Figma node `428:12419` đã được ghi nhận nhưng **visual not validated** vì Figma MCP trong phiên hiện tại chưa cung cấp design context/screenshot/assets.
 
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Chi tiết xem `mobile/README.md` và `mobile/docs/slice-1-traceability.md`.

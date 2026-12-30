@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "IDOLY",
+    "slug": "idoly-mobile",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "scheme": "idoly",
+    "userInterfaceStyle": "light",
+    "android": {
+      "predictiveBackGestureEnabled": true
+    },
+    "web": {
+      "output": "server"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#FFF9F3"
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}
